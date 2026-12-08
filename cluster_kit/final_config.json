@@ -1,0 +1,22 @@
+{
+  "seed": 12,
+  "subgnn": {
+    "trainable_cc": false,
+    "freeze_node_embeds": true
+  },
+  "sec_weight": 1.0,
+  "dropout": 0.2,
+  "weight_decay": 0.01,
+  "ema": 0.996,
+  "lr": 0.001,
+  "batch_size": 64,
+  "epochs": 25,
+  "patience": 10,
+  "modality_dropout": 0.1,
+  "max_train_sec": 7200,
+  "step_loss_weight": 0.3,
+  "iqr_k": 1.5,
+  "lazy_subgnn": true,
+  "es_min_delta": 0.5,
+  "deterministic": true
+}
